@@ -1,0 +1,18 @@
+﻿<h1>Welcome to Home Controller Index. Today is @DateTime.Now.ToString()</h1>
+
+@{
+    int a = 10;
+    int b = 20;
+    int c = a + b;
+
+    string[] s = { "Apple", "Mango", "Papaya", "Grapes" };
+
+}
+
+<p>The sum of @a and @b is @c</p>
+
+<ul>
+    @foreach(var k in s){
+        <li>@k  </li>
+    }
+</ul>
